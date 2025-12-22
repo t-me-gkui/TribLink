@@ -15,6 +15,8 @@ declare module "next/image" {
     height?: number | string
     fill?: boolean
     priority?: boolean
+    quality?: number
+    sizes?: string
     placeholder?: "blur" | "empty"
     blurDataURL?: string
   }

@@ -1,12 +1,12 @@
 "use client"
 
 import { useEffect } from "react"
-import { useRouter, usePathname } from "next/navigation"
+import { useRouter } from "next/router"
 import { useAuth } from "@/hooks/use-auth"
 
 export default function AuthGuard({ children }: { children: React.ReactNode }) {
   const router = useRouter()
-  const pathname = usePathname()
+  const pathname = router.pathname
   const isLoggedIn = useAuth((s) => s.isLoggedIn)
 
   useEffect(() => {
