@@ -82,6 +82,7 @@ export default function ProductCard({ product, section }: ProductCardProps) {
             type="button"
             onClick={(e) => {
               e.preventDefault()
+              e.stopPropagation()
               handleWishlist()
             }}
             title={inWishlist ? "Remove from wishlist" : "Add to wishlist"}
@@ -121,6 +122,7 @@ export default function ProductCard({ product, section }: ProductCardProps) {
           <Button
             onClick={(e) => {
               e.preventDefault()
+              e.stopPropagation()
               handleAddToCart()
             }}
             className="w-full bg-orange-600 hover:bg-orange-700 text-white flex items-center justify-center gap-2"
